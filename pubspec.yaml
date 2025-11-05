@@ -1,0 +1,29 @@
+name: travel_apps
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/onboard1.jpg
+    - assets/images/onboard2.png
+    - assets/icons/facebook.png
+    - assets/icons/instagram.png
+    - assets/icons/twitter.png
+    - assets/images/profile.jpg
+    - assets/images/destination1.jpg
+    - assets/images/destination2.png
+    - assets/images/destination3.jpg
